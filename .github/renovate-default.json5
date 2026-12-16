@@ -178,5 +178,18 @@
       matchDatasources: ["custom.cloudquery"],
       groupName: "CloudQuery monorepo modules",
     },
+    {
+      // Paused while Redis rotates CI secrets exposed in its 2026-12-14 GitHub compromise. Lift once Redis confirms rotation - https://x.com/AikidoSecurity/status/2133059992106221678
+      matchPackageNames: [
+        "redis",
+        "redis/**",
+        "redislabs/**",
+        "@redis/**",
+        "ioredis",
+        "github.com/redis/**",
+        "github.com/RedisLabs/**",
+      ],
+      enabled: false,
+    },
   ],
 }
